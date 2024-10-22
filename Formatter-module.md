@@ -1,7 +1,18 @@
-# Formatter module.
+= Formatter Module =
 
 * This module is used to retrieve data from CSV files and store all the necessary information in a MongoDB instance.
 
-* To properly work, the CSV files will need to have 10 columns following this pattern:
-  > scientific_name, domain, phylum, class, order, habitat, boddy_mass, absolute_size, nutrition_type
+* To work properly, the CSV files need to have 10 columns following this pattern:
+  > scientific_name, domain, phylum, class, order, habitat, body_mass, absolute_size, nutrition_type
+
+* Here's a diagram of how the module is structured:
+  [[Image:Diagrama_formatter.png|Diagram of Formatter Module]]
+
+* Two arguments are passed to the module: ''file'' and ''c_name''.
+  - ''file'': Name of the CSV file under ''data/habitats''
+  - ''c_name'': Name of the document to be stored in the MongoDB instance.
+
+* The return value will be ''False'' in case something goes wrong or ''True'' otherwise.
+
+
 
