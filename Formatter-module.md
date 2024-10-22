@@ -1,4 +1,4 @@
-= Formatter Module =
+# Formatter Module
 
 * This module is used to retrieve data from CSV files and store all the necessary information in a MongoDB instance.
 
