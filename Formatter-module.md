@@ -6,7 +6,9 @@
   > scientific_name, domain, phylum, class, order, habitat, body_mass, absolute_size, nutrition_type
 
 * Here's a diagram of how the module is structured:
-  [[Image:Diagrama_formatter.png|Diagram of Formatter Module]]
+  
+![Diagrama_formatter](https://github.com/user-attachments/assets/8cb1bf36-37a7-4b59-adc5-fc642d863422)
+
 
 * Two arguments are passed to the module: ''file'' and ''c_name''.
   - ''file'': Name of the CSV file under ''data/habitats''
