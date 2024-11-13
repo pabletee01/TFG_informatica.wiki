@@ -29,3 +29,5 @@ Otherwise, if we have an animal like this:
 It will not be considered as CATEGORY_1 and will be stored like this:
 
 > {'_id': ObjectId('6734ede1628250c466fce33a'), 'name': 'Tayassu_tajacu', 'kingdom': 'Animalia', 'weight': 22000.0, 'size': 88.934, 'diet': 'herbivore|omnivore', 'class': {}}
+
+# Classifier design.
