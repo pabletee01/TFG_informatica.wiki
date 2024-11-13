@@ -14,16 +14,16 @@ If we have a category like this:
 
 And a living being formatted like this:
 
-{'_id': ObjectId('6734ede1628250c466fce33c'), 'name': 'Ulva_flexuosa', 'kingdom': 'Plantae', 'weight': 0.0, 'size': 0.0, 'diet': 'photoautotroph'}
+> {'_id': ObjectId('6734ede1628250c466fce33c'), 'name': 'Ulva_flexuosa', 'kingdom': 'Plantae', 'weight': 0.0, 'size': 0.0, 'diet': 'photoautotroph'}
 
 It will meet the criteria needed to be CATEGORY_1 and will be stored in the curated data base client like this:
 
-{'_id': ObjectId('6734ede1628250c466fce33c'), 'name': 'Ulva_flexuosa', 'kingdom': 'Plantae', 'weight': 0.0, 'size': 0.0, 'diet': 'photoautotroph', 'class': {'CATEGORY_1'}}
+> {'_id': ObjectId('6734ede1628250c466fce33c'), 'name': 'Ulva_flexuosa', 'kingdom': 'Plantae', 'weight': 0.0, 'size': 0.0, 'diet': 'photoautotroph', 'class': {'CATEGORY_1'}}
 
 Otherwise, if we have an animal like this:
 
-{'_id': ObjectId('6734ede1628250c466fce33a'), 'name': 'Tayassu_tajacu', 'kingdom': 'Animalia', 'weight': 22000.0, 'size': 88.934, 'diet': 'herbivore|omnivore'}
+> {'_id': ObjectId('6734ede1628250c466fce33a'), 'name': 'Tayassu_tajacu', 'kingdom': 'Animalia', 'weight': 22000.0, 'size': 88.934, 'diet': 'herbivore|omnivore'}
 
 It will not be considered as CATEGORY_1 and will be stored like this:
 
-{'_id': ObjectId('6734ede1628250c466fce33a'), 'name': 'Tayassu_tajacu', 'kingdom': 'Animalia', 'weight': 22000.0, 'size': 88.934, 'diet': 'herbivore|omnivore', 'class': {}}
+> {'_id': ObjectId('6734ede1628250c466fce33a'), 'name': 'Tayassu_tajacu', 'kingdom': 'Animalia', 'weight': 22000.0, 'size': 88.934, 'diet': 'herbivore|omnivore', 'class': {}}
