@@ -6,5 +6,5 @@
 ![image](https://github.com/user-attachments/assets/2d3b7749-0659-4b84-b83e-8a0111f4d946)
 
 
-- tag and requirements fields are compulsory, under requirements we can define or/and rules composed of diet/kingdom key value fields. The engine will check the corresponding field in the document stored in the formatter's mongoDB client for each animal and will assign a category if the requirements are met, for example:
+- The configuration file can have as much categories as wanted. Tag and requirements fields are compulsory, under requirements we can define or/and rules composed of diet/kingdom key value fields. The engine will check the corresponding field in the document stored in the formatter's mongoDB client for each animal and will assign a category if the requirements are met, for example:
 
