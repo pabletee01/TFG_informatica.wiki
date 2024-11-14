@@ -31,3 +31,5 @@ It will not be considered as CATEGORY_1 and will be stored like this:
 > {'_id': ObjectId('6734ede1628250c466fce33a'), 'name': 'Tayassu_tajacu', 'kingdom': 'Animalia', 'weight': 22000.0, 'size': 88.934, 'diet': 'herbivore|omnivore', 'class': {}}
 
 # Classifier design.
+![Diagrama_Classifier](https://github.com/user-attachments/assets/7930ff4e-fee8-4b04-bd6a-663f501d18f6)
+
