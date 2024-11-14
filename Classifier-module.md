@@ -33,3 +33,13 @@ It will not be considered as CATEGORY_1 and will be stored like this:
 # Classifier design.
 ![Diagrama_Classifier](https://github.com/user-attachments/assets/7930ff4e-fee8-4b04-bd6a-663f501d18f6)
 
+The classifier module is composed of 4 methods:
+
+- The main method, classifier(), orchestates all actions performed by the module while also doing most of the computation.
+
+- The read_habitat() method reads documents previously stored by the formatter module and returns them to the main method.
+
+- The engine_loader() reads from a yaml configuration file the rules that the module must follow, as explained in the previous section.
+
+- The insert_habitat_curated() method stores the classified information under a new client called ANMdb_curated on a document with the name indicated on the function parameter
+
