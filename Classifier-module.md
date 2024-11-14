@@ -43,3 +43,6 @@ The classifier module is composed of 4 methods:
 
 - The insert_habitat_curated() method stores the classified information under a new client called ANMdb_curated on a document with the name indicated on the function parameter
 
+- The return value will be True in case everything is OK and False otherwise.
+
+- As input parameters we have: c_name, used to indicate the name of the document to read from; c_out, that is the name of the document where the classified information will be stored and config_file, that holds the name of the configuration file containing the rules of the classification engine. 
