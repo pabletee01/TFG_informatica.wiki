@@ -1,4 +1,11 @@
-# Installation process
+# Installation process (Ubuntu)
+
+To install all requirments you'll first need to install python and the virtual environment tools
+
+```bash
+sudo apt update
+sudo apt install python3 python3-pip python3-venv
+```
 
 To install all necessary requirements to run the application, a script has been provided. To run the script, go to the base directory of the project and run `./setup.sh`.
 
