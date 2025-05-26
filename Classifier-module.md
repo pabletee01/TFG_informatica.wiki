@@ -49,10 +49,14 @@ The classifier module is composed of 4 methods:
 
 # Engine loader for habitat 
 
-- This module also halps to classify living beings depending on the niche that they occupy in the habitat they live. For this purpose, two main niches have been defined, aquatic and terrestial. Having this in account, we can classify a species between this two by the data defined in a configuration yaml file under config_habitat directory.
+- This module also helps to classify living beings depending on the niche that they occupy in the habitat they live. For this purpose, two main niches have been defined, aquatic and terrestial. Having this in account, we can classify a species between this two by the data defined in a configuration yaml file under config_habitat directory.
 
 - The engine loader loads the configuration file as a dictionary and uses it as the return value. For the loader to work, it needs the configuration file to follow this structure:
 
 ![image](https://github.com/user-attachments/assets/25dd4c51-7f76-44c3-b12a-86a7a316ba72)
 
 Where Niche_A classifies a species as a terrestrial living being and Niche_B as an aquatic one. Multiple niches can be defined under each category.
+
+# Classifier habitat design
+
+- 
