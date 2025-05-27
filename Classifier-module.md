@@ -63,3 +63,5 @@ Where Niche_A classifies a species as a terrestrial living being and Niche_B as 
 - This part of the module works in a similar way as the one shown above. The loaded habitat will transition from one collection to another where the terrestrial or aquatic tag (or both) will be added to each living organism of the collection.
 
 - Now, the read_habitat_curated() reads from the ANMdb_curated client instead from the ANMdb_non_curated one.
+
+- The return value will be True if everything is ok and False otherwhise
