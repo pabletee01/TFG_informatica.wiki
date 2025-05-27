@@ -58,5 +58,5 @@ The classifier module is composed of 4 methods:
 Where Niche_A classifies a species as a terrestrial living being and Niche_B as an aquatic one. Multiple niches can be defined under each category.
 
 # Classifier habitat design
+![classifier_habitat_diagram](https://github.com/user-attachments/assets/fb4f13fa-3028-4e16-9a90-9b05d67ebbcc)
 
-- 
